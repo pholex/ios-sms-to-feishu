@@ -1,0 +1,8 @@
+.env
+
+# 生成产物（自用版含明文 webhook，制成品一律不入库）
+*.plist
+*.shortcut
+
+__pycache__/
+.DS_Store
